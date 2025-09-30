@@ -1,0 +1,14 @@
+Controles do jogo:
+
+- Setas → mover a fada para todos os lados
+- Espaço → iniciar o jogo (após tela de instruções)
+- R → jogar novamente (após vencer)
+- Q → sair do jogo (após vencer)
+
+Objetivo do jogo:
+- Colete todas as moedas douradas
+- Evite os monstros, eles reiniciam a posição da fada
+- Entre no portal para vencer
+
+Observações:
+- Existe um limite de tempo de 3 minutos para coletar todas as moedas
